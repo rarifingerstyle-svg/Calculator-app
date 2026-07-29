@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="theme-1">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png" />
+  <title>Frontend Mentor | Calculator app</title>
+
+  <!-- Font League Spartan -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <main class="calculator" role="application" aria-label="Calculator">
+    <!-- Header -->
+    <header class="calculator__header">
+      <h1 class="calculator__logo">calc</h1>
+
+      <div class="theme-switcher">
+        <span class="theme-switcher__label" id="theme-label">THEME</span>
+        <div class="theme-switcher__control" role="radiogroup" aria-labelledby="theme-label">
+          <div class="theme-switcher__numbers" aria-hidden="true">
+            <span>1</span>
+            <span>2</span>
+            <span>3</span>
+          </div>
+          <div class="theme-switcher__track">
+            <input type="radio" name="theme" id="theme-1" value="theme-1" checked aria-label="Theme 1" />
+            <input type="radio" name="theme" id="theme-2" value="theme-2" aria-label="Theme 2" />
+            <input type="radio" name="theme" id="theme-3" value="theme-3" aria-label="Theme 3" />
+            <span class="theme-switcher__thumb" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Display -->
+    <section class="calculator__display" aria-live="polite" aria-atomic="true">
+      <output class="calculator__output" id="display">0</output>
+    </section>
+
+    <!-- Keypad -->
+    <section class="calculator__keypad" aria-label="Keypad">
+      <button type="button" class="key" data-value="7">7</button>
+      <button type="button" class="key" data-value="8">8</button>
+      <button type="button" class="key" data-value="9">9</button>
+      <button type="button" class="key key--action" data-action="delete">DEL</button>
+
+      <button type="button" class="key" data-value="4">4</button>
+      <button type="button" class="key" data-value="5">5</button>
+      <button type="button" class="key" data-value="6">6</button>
+      <button type="button" class="key key--operator" data-value="+">+</button>
+
+      <button type="button" class="key" data-value="1">1</button>
+      <button type="button" class="key" data-value="2">2</button>
+      <button type="button" class="key" data-value="3">3</button>
+      <button type="button" class="key key--operator" data-value="-">−</button>
+
+      <button type="button" class="key" data-value=".">.</button>
+      <button type="button" class="key" data-value="0">0</button>
+      <button type="button" class="key key--operator" data-value="/">÷</button>
+      <button type="button" class="key key--operator" data-value="×">×</button>
+
+      <button type="button" class="key key--action key--span-2" data-action="reset">RESET</button>
+      <button type="button" class="key key--equals key--span-2" data-action="equals">=</button>
+    </section>
+  </main>
+
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" rel="noopener">Frontend Mentor</a>.
+    Coded by <a href="">Ahmad Asrari</a>.
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
