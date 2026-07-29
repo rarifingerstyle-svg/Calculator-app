@@ -59,8 +59,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Batasi panjang integer agar tidak overflow display
     if (intPart.replace('-', '').length > 15) {
-      const isNeg = intPart.startsWith('-');
-      const num = parseFloat(str);
+          const num = parseFloat(str);
       if (Number.isNaN(num)) return 'Error';
       // Gunakan notasi ilmiah jika terlalu panjang
       return num.toExponential(6);
